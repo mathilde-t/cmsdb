@@ -171,3 +171,14 @@ cpn.add_dataset(
     n_events=27789.0, # this n_events is the gensumwt
     aux={'is_signal': True, 'n_events': 29387} # n_events in aux is the nEvents produced
 )
+
+cpn.add_dataset(
+    name='h_vbf_tautau_UncorrelatedDecay_Filtered',
+    id=22140195,
+    is_data=False,
+    processes=[procs.h_vbf_htt],
+    keys=['/VBFHToTauTau_UncorrelatedDecay_Filtered'],
+    n_files=10,
+    n_events=5088809.0, # this n_events is the gensumwt #TODO
+    aux={'is_signal': True, 'n_events': 5088809} # n_events in aux is the nEvents produced
+)
